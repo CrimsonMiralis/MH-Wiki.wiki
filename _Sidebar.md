@@ -5,4 +5,4 @@
 
 * [Weapon IDs](https://github.com/CrimsonMiralis/MH-Wiki/wiki/General-File-Uses)
 </details>
-<details>
+
