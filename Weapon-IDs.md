@@ -7,5 +7,5 @@
 |Weapon Name        |Model ID|
 |-------------------|--------|
 |Demonbind          |axe004  |
-|Grand Demonbind    |axe005  |
-|Celestial Demonbind|axe006  |
+|Grand Demonbind    |axe004  |
+|Celestial Demonbind|axe004  |
