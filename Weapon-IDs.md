@@ -3,3 +3,9 @@
 
 
 # Swaxe
+
+|Weapon Name        |Model ID|
+|-------------------|--------|
+|Demonbind          |axe004  |
+|Grand Demonbind    |axe005  |
+|Celestial Demonbind|axe006  |
