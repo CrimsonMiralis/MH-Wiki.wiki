@@ -9,3 +9,5 @@
 |Demonbind          |axe004  |
 |Grand Demonbind    |axe004  |
 |Celestial Demonbind|axe004  |
+|Dios Axe           |axe036  |
+|Dios Axe+          |axe036  |
