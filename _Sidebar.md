@@ -3,6 +3,6 @@
 <details>
 <summary>MH3U</summary>
 
-* [Weapon IDs](https://github.com/CrimsonMiralis/MH-Wiki/wiki/General-File-Uses)
+* [Weapon IDs](https://github.com/CrimsonMiralis/MH-Wiki/wiki/Weapon-IDs)
 </details>
 
